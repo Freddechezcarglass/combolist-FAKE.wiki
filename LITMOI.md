@@ -1,0 +1,1 @@
+pour lancer tu vas dans le chier ou tu as mis le FAKE GEN COMBO , y a écrit generateur_combolist.... tu supp tu fais CMD ensuite tu acc , dans CMD tu écris python gen.py
